@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-050451-CC83-NoEquilateralTilingOfSide105ByThreeFiveSevenTriangles",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "d5b60b6d5255e0b47ac13f04b118a710fa77fde391ebc878dc708810d15f82ef",
+      "source": {
+        "revision": "98a09c6956cc713900b8fd91a0bc48f48819cbba",
+        "path": "README.md",
+        "sha256": "206134762af0ac3a6811d8099bcecac7175d0d7507ca4ef273b6779c47accf8a",
+        "authors": [
+          "Yan X Zhang"
+        ],
+        "locator": "Section 3.1, PDF and printed p. 6, the side-length 105 case in the example immediately after Conjecture 2. The definition and area formula are on p. 5.",
+        "prior_credit": "Yan X Zhang explicitly conjectured nonexistence at side length 105. Denis Paliy’s construction at multiplier seven gives a side-105 equilateral triangle tiled by 735 congruent triangles of the specified size, refuting that case. Vico Bonfioli reports a Lean check of the side-60 seed used in Paliy’s construction."
+      },
+      "reading": {
+        "en": {
+          "statement": "Yan X Zhang conjectured that there is no tiling of an equilateral triangle whose three sides each have length $105$ by triangles with side lengths $3$, $5$, and $7$.",
+          "title": "Zhang’s tiling conjecture for an equilateral triangle of side length 105",
+          "value": "Fixing the outer side length and the tile side lengths gives a precise Lean proposition whose negation can be proved with Paliy’s exact construction."
+        },
+        "zh": {
+          "statement": "Yan X Zhang 猜想，三边长度均为 $105$ 的等边三角形无法用边长为 $3$、$5$、$7$ 的三角形铺满。",
+          "title": "边长为 105 的等边三角形铺砌猜想",
+          "value": "固定外三角形和每块小三角形的边长后，原猜想成为一个精确的 Lean 命题。Paliy 的精确铺砌给出了该命题的反例。"
+        }
+      }
+    }
+  }
 }
